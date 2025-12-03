@@ -1,0 +1,45 @@
+# Core deep learning
+torch
+transformers
+tokenizers
+bitsandbytes
+deepspeed
+flash-attn
+xformers
+
+# Vision and sequence backbones
+timm
+mamba-ssm
+monai
+nnunetv2
+opencv-python
+Pillow
+
+# Data and utilities
+numpy
+pandas
+matplotlib
+requests
+tqdm
+packaging
+shortuuid
+editdistance
+pycocoevalcap
+scikit-learn
+
+# Model hosting and adapters
+huggingface_hub
+peft
+
+# Serving and orchestration
+fastapi
+uvicorn
+gradio
+streamlit
+ray
+sglang
+
+# Optional multimodal helpers
+openai
+pydantic
+s2wrapper
