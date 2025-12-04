@@ -1,10 +1,10 @@
 # Core deep learning
-torch
+# torch             # replaced to "pip install torch torchvision torchaudio"
 transformers
 tokenizers
 bitsandbytes
 deepspeed
-flash-attn
+# flash-attn        # replaced to "pip install packaging ninja psutil" and then -> "pip install flash-attn --no-build-isolation"
 xformers
 
 # Vision and sequence backbones
@@ -42,4 +42,4 @@ sglang
 # Optional multimodal helpers
 openai
 pydantic
-s2wrapper
+# s2wrapper
